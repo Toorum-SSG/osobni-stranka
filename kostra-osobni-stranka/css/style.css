@@ -134,6 +134,18 @@ th, td {
   text-align: left; 
 }
 
+a { 
+  transition: color 0.2s, background-color 0.2s, border-color 0.2s;
+}
+
+nav a { 
+  transition: transform 0.2s, border-color 0.2s; 
+}
+
+nav a:hover { 
+  transform: translateY(-2px); 
+}
+
 @media (min-width: 40em) {
   nav ul {
     flex-direction: row; flex-wrap: wrap; 
@@ -210,7 +222,15 @@ th, td {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  html { 
+    scroll-behavior: auto; 
+  }
+
+  *, *::before, *::after {
+    animation: none;
+    transition: none;
+    transform: none;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
