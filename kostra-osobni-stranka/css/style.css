@@ -234,7 +234,10 @@ nav a:hover {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  .card, table {
+    background-color: var(--card-solid);
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
