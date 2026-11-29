@@ -174,7 +174,15 @@ th, td {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    color-scheme: dark;
+    --bg: #0f1115;
+    --bg-2: #1b2230;
+    --text: #ececec;
+    --card-bg: rgb(30 36 48 / 0.7);
+    --card-solid: #1e2430;
+    --card-border: #8a94a6;
+    --link: #8ab4f8;
+    --focus: #fbbf24;
   }
 }
 
