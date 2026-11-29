@@ -241,5 +241,25 @@ nav a:hover {
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  body { 
+    background-image: none; 
+  }
+
+  .card, table, th, td {
+    border: 1px solid CanvasText;
+    background-color: Canvas;
+    box-shadow: none;
+  }
+
+  nav a, .skip-link { 
+    border: 2px solid LinkText; 
+  }
+
+  a { 
+    color: LinkText; 
+  }
+
+  :focus-visible { 
+    outline: 3px solid Highlight; outline-offset: 3px; 
+  }
 }
