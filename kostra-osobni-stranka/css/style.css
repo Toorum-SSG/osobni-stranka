@@ -1,0 +1,161 @@
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --bg-2: #dfe9fb;
+  --text: #1a1a1a;
+  --card-bg: rgb(255 255 255 / 0.7);
+  --card-solid: #ffffff;
+  --card-border: #6b7280;
+  --link: #0b57d0;
+  --focus: #b45309;
+}
+
+*, *::before, *::after { 
+  box-sizing: border-box; 
+}
+
+html {
+   scroll-behavior: smooth; scroll-padding-top: 1rem; 
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background-color: var(--bg);
+  background-image: linear-gradient(135deg, var(--bg), var(--bg-2));
+  background-attachment: fixed;
+}
+
+.site-header, main, footer {
+  width: min(100%, 70rem);
+  margin-inline: auto;
+  padding: 1rem;
+}
+
+h1, h2, h3 {
+   line-height: 1.2; 
+}
+
+a {
+   color: var(--link); 
+}
+
+:focus-visible {
+     outline: 3px solid var(--focus); outline-offset: 3px; 
+}
+
+img { 
+  max-width: 100%; height: auto; border-radius: 0.5rem; 
+}
+
+address {
+   font-style: normal;
+}
+
+.skip-link {
+  position: absolute; left: 0.5rem; top: -5rem; z-index: 10;
+  padding: 0.75rem 1rem;
+  background: var(--text); color: var(--bg);
+  border-radius: 0.25rem;
+}
+
+.skip-link:focus {
+   top: 0.5rem; 
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+nav a {
+  display: block; 
+  min-height: 2.75rem;
+  padding: 0.6rem 1rem;
+  border: 2px solid var(--card-border); 
+  border-radius: 0.5rem;
+  color: var(--link);
+  text-decoration: none;
+}
+
+nav a:hover, nav a:focus-visible {
+  border-color: var(--link); 
+}
+
+.card, table {
+  background: var(--card-bg);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--card-border);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  margin-block: 1rem;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.12);
+}
+
+.card { 
+  animation: card-in 0.6s ease-out backwards; 
+}
+
+#projekty { 
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; 
+}
+
+#projekty .card {
+  margin: 0; 
+}
+
+#projekty h2 { 
+  margin-block: 0; 
+}
+
+table { 
+  width: 100%; border-collapse: collapse; padding: 0; 
+}
+
+caption { 
+  text-align: left; font-weight: 700; padding-block: 0.5rem; 
+}
+
+th, td { 
+  border: 1px solid var(--card-border); padding: 0.5rem 0.75rem; text-align: left; 
+}
+
+@media (min-width: 40em) {
+  /* TODO */
+}
+
+@media (min-width: 60em) {
+  /* TODO */
+}
+
+@media (min-width: 80em) {
+  /* TODO */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* TODO */
+  }
+}
+
+@media (prefers-contrast: more) {
+  /* TODO */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* TODO */
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  /* TODO */
+}
+
+@media (forced-colors: active) {
+  /* TODO */
+}
