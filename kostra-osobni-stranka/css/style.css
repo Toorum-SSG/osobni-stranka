@@ -172,22 +172,41 @@ th, td {
   }
 }
 
-@media (prefers-color-scheme: dark) {
+@media (prefers-contrast: more) {
   :root {
-    color-scheme: dark;
-    --bg: #0f1115;
-    --bg-2: #1b2230;
-    --text: #ececec;
-    --card-bg: rgb(30 36 48 / 0.7);
-    --card-solid: #1e2430;
-    --card-border: #8a94a6;
-    --link: #8ab4f8;
-    --focus: #fbbf24;
+    --bg: #ffffff;
+    --bg-2: #ffffff;
+    --text: #000000;
+    --card-bg: #ffffff;
+    --card-solid: #ffffff;
+    --card-border: #000000;
+    --link: #0000c8;
+    --focus: #000000;
+  }
+  body {
+    background-image: none; 
+  }
+  a {
+    text-decoration: underline; 
+    text-decoration-thickness: 0.15em; 
+  }
+
+  .card, table, th, td, nav a { 
+    border: 2px solid var(--card-border); 
   }
 }
 
-@media (prefers-contrast: more) {
-  /* TODO */
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --bg: #000000;
+    --bg-2: #000000;
+    --text: #ffffff;
+    --card-bg: #000000;
+    --card-solid: #000000;
+    --card-border: #ffffff;
+    --link: #9fc5ff;
+    --focus: #ffff00;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
